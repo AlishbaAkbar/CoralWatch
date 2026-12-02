@@ -1,0 +1,16 @@
+:root {
+  --abyss: #04131c;
+  --trench: #082a36;
+  --kelp: #0e4650;
+  --turquoise: #2ec4b6;
+  --seafoam: #9fe8d2;
+  --coral: #ff7a59;
+  --text: #e8f4f2;
+  --muted: #9fb9b9;
+  --line: rgba(159, 232, 210, 0.18);
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  --pad: clamp(1.25rem, 5vw, 4.5rem);
+  --max: 1200px;
+  --nav-h: 4.25rem;
+}
